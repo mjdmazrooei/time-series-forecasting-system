@@ -1,4 +1,4 @@
-# Time-Series Forecasting System (End-to-End, GitHub-Ready)
+# Time-Series Forecasting System 
 
 A portfolio-grade **time-series forecasting** project that goes beyond “fit a model”:
 - Dataset build (public dataset download **or** synthetic fallback)
